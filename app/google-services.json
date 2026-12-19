@@ -15,6 +15,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "835182828698-e1j2vvlkrlgv2tvio3mtueebcg5gvpmb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "in.progressivecoachingcentre.app",
+            "certificate_hash": "33b408424f4e6e5d00e0040f897f59f813acfcee"
+          }
+        },
+        {
           "client_id": "835182828698-p2cjvljc0opchm1r35vbs8n1fe9e29rs.apps.googleusercontent.com",
           "client_type": 3
         }
