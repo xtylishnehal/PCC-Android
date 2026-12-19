@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "835182828698",
+    "firebase_url": "https://pcc-gk-test-default-rtdb.firebaseio.com",
+    "project_id": "pcc-gk-test",
+    "storage_bucket": "pcc-gk-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835182828698:android:7214baa746ddcb55965323",
+        "android_client_info": {
+          "package_name": "in.progressivecoachingcentre.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "835182828698-p2cjvljc0opchm1r35vbs8n1fe9e29rs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSI-4923TKJFaBrync6i2QX_J8oK2RG4Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "835182828698-p2cjvljc0opchm1r35vbs8n1fe9e29rs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
