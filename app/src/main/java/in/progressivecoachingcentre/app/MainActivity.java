@@ -19,7 +19,6 @@ import androidx.credentials.exceptions.GetCredentialException;
 
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption;
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential;
-import com.google.android.libraries.identity.googleid.GoogleIdTokenParsingException;
 import com.google.firebase.auth.AuthCredential;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.GoogleAuthProvider;
@@ -95,8 +94,13 @@ public class MainActivity extends AppCompatActivity {
                         try {
                             GoogleIdTokenCredential credential =
                                     GoogleIdTokenCredential.createFrom(response.getCredential().getData());
-                            authenticateFirebaseAndBridge(credential.getIdToken());
-                        } catch (GoogleIdTokenParsingException e) {
+                            String idToken = credential.getIdToken();
+                            if (idToken == null || idToken.isEmpty()) {
+                                notifyWebError("TOKEN_PARSE_ERROR");
+                                return;
+                            }
+                            authenticateFirebaseAndBridge(idToken);
+                        } catch (Exception e) {
                             notifyWebError("TOKEN_PARSE_ERROR");
                         }
                     }
