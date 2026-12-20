@@ -55,6 +55,7 @@ public class MainActivity extends AppCompatActivity {
 
         webView.addJavascriptInterface(new NativeAuthBridge(), "PCCNativeAuth");
 
+
         webView.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
